@@ -1,1 +1,1 @@
-# learn_git
+# Test repo to help Charlie learn GitHub use
